@@ -67,7 +67,7 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Quick Links</h4>
+            <h4 className="font-semibold text-secondary-foreground mb-4">Quick Links</h4>
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.name}>
@@ -84,7 +84,7 @@ const Footer = () => {
 
           {/* Support Links */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Support</h4>
+            <h4 className="font-semibold text-secondary-foreground mb-4">Support</h4>
             <ul className="space-y-2">
               {supportLinks.map((link) => (
                 <li key={link.name}>
@@ -101,7 +101,7 @@ const Footer = () => {
 
           {/* Newsletter Signup */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Stay Updated</h4>
+            <h4 className="font-semibold text-secondary-foreground mb-4">Stay Updated</h4>
             <p className="text-sm text-muted-foreground mb-4">
               Subscribe to our newsletter for the latest Manchester United news and updates.
             </p>

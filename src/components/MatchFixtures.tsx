@@ -14,7 +14,7 @@ const MatchFixtures = () => {
       competition: "Premier League",
       matchday: "Matchday 29",
       isHome: true,
-      ticketsAvailable: true
+      jerseyAvailable: true
     },
     {
       id: 2,
@@ -25,7 +25,7 @@ const MatchFixtures = () => {
       competition: "Premier League",
       matchday: "Matchday 30",
       isHome: false,
-      ticketsAvailable: false
+      jerseyAvailable: true
     },
     {
       id: 3,
@@ -36,7 +36,7 @@ const MatchFixtures = () => {
       competition: "FA Cup",
       matchday: "Quarter Final",
       isHome: true,
-      ticketsAvailable: true
+      jerseyAvailable: true
     }
   ];
 
@@ -132,11 +132,11 @@ const MatchFixtures = () => {
                       </div>
                     </div>
 
-                    {match.ticketsAvailable && (
+                    {match.jerseyAvailable && (
                       <div className="mt-4 pt-4 border-t border-border">
                         <Button size="sm" className="w-full" variant="outline">
                           <Trophy className="w-4 h-4 mr-2" />
-                          Get Tickets
+                          Shop Jersey
                         </Button>
                       </div>
                     )}

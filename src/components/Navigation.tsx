@@ -6,12 +6,12 @@ const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   const navItems = [
-    { name: 'Home', href: '#home', icon: Home },
+    { name: 'Home', href: '/', icon: Home },
     { name: 'Transfer News', href: '#transfers', icon: TrendingUp },
-    { name: 'Team News', href: '#team', icon: FileText },
-    { name: 'Academy', href: '#academy', icon: Users },
+    { name: 'Team News', href: '/team-news', icon: FileText },
+    { name: 'Academy', href: '/academy-news', icon: Users },
     { name: 'Fixtures', href: '#fixtures', icon: Calendar },
-    { name: 'EPL Table', href: '#table', icon: Table },
+    { name: 'EPL Table', href: '/epl-table', icon: Table },
     { name: 'Squad', href: '#squad', icon: Trophy },
     { name: 'Fan Blog', href: '#blog', icon: FileText },
   ];
@@ -21,7 +21,7 @@ const Navigation = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <div className="flex items-center space-x-3">
+          <a href="/" className="flex items-center space-x-3 hover:opacity-80 transition-opacity duration-200">
             <div className="w-10 h-10 bg-gradient-to-br from-red-600 to-red-800 rounded-lg flex items-center justify-center shadow-lg">
               <span className="text-white font-bold text-xl">U</span>
             </div>
@@ -29,7 +29,7 @@ const Navigation = () => {
               <h1 className="text-xl font-bold text-gradient">The United Zone</h1>
               <p className="text-xs text-muted-foreground">Official Fan Hub</p>
             </div>
-          </div>
+          </a>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
