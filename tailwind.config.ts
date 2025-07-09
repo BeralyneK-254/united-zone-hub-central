@@ -61,6 +61,14 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
+				},
+				// Manchester United Brand Colors
+				united: {
+					red: 'hsl(var(--united-red))',
+					'red-light': 'hsl(var(--united-red-light))',
+					'red-dark': 'hsl(var(--united-red-dark))',
+					black: 'hsl(var(--united-black))',
+					gold: 'hsl(var(--united-gold))'
 				}
 			},
 			borderRadius: {
